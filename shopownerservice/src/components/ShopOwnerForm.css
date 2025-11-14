@@ -1,0 +1,90 @@
+/* ShopOwnerForm.css */
+/* --- Enhanced Color & Font Styling --- */
+
+.form-container {
+  background: #f9fbff;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 500px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border: 1px solid #e6ebf2;
+  font-family: 'Poppins', sans-serif;
+}
+
+.form-container h2 {
+  color: #1e2a78;
+  margin-bottom: 20px;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Form Layout */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+/* Input Fields */
+.input-field {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  color: #333;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.input-field::placeholder {
+  color: #8a8f99;
+  font-style: italic;
+}
+
+.input-field:focus {
+  border-color: #4a6cf7;
+  box-shadow: 0 0 8px rgba(74, 108, 247, 0.3);
+  outline: none;
+}
+
+/* Submit Button */
+button.input-field {
+  background: linear-gradient(135deg, #4a6cf7, #5fc3e4);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 400px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  border-radius: 10px;
+}
+
+button.input-field:hover {
+  background: linear-gradient(135deg, #3759e4, #49b5d3);
+  box-shadow: 0 4px 12px rgba(74, 108, 247, 0.4);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .form-container {
+    padding: 20px;
+  }
+
+  .form-container h2 {
+    font-size: 1.4rem;
+  }
+
+  .input-field {
+    font-size: 0.95rem;
+  }
+}

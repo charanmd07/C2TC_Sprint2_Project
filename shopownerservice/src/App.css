@@ -1,0 +1,60 @@
+.App {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #fff4f6, #dbdde3);
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* ====== Heading ====== */
+h1 {
+  color: #333;
+  font-size: 5rem;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* ====== Layout for Form + List ====== */
+.main-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 20px;
+}
+
+/* Left section (Form) */
+.left-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* Right section (List) */
+.right-section {
+  flex: 2;
+}
+
+/* ====== Responsive layout for mobile ====== */
+@media (max-width: 900px) {
+  .main-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left-section,
+  .right-section {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
